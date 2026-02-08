@@ -1,12 +1,16 @@
-from pydantic import BaseModel, Field, field_validator
 from typing import Optional
 
+from pydantic import BaseModel, field_validator
+
+
 class Airport(BaseModel):
+    """Pydantic schema for airport validation."""
+    
     ident: str
     name: str
     type: str
-    latitude: float = Field(alias='latitude_deg')
-    longitude: float = Field(alias='longitude_deg')
+    latitude: float
+    longitude: float
     iso_country: str
     municipality: Optional[str] = None
     iata_code: str

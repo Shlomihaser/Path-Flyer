@@ -2,6 +2,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
+    """Application configuration from environment variables."""
+    
     DB_USER: str
     DB_PASSWORD: str
     DB_NAME: str

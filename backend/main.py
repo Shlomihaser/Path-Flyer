@@ -1,6 +1,6 @@
 from services.db import init_db
-from jobs.ingest_airports import ingest_airports
+from jobs.ingest import run_ingestion
 
 if __name__ == "__main__":
     init_db()
-    ingest_airports()
+    run_ingestion()

@@ -1,10 +1,11 @@
 from sqlalchemy import Column, String, Float, Integer
+
 from services.db import Base
 
+
 class Airport(Base):
-    """
-    SQLAlchemy model representing the 'airports' table in Postgres.
-    """
+    """Airports table."""
+    
     __tablename__ = 'airports'
 
     id = Column(Integer, primary_key=True, index=True)
@@ -15,4 +16,4 @@ class Airport(Base):
     longitude = Column(Float, nullable=False)
     iso_country = Column(String, nullable=False)
     municipality = Column(String, nullable=True)
-    iata_code = Column(String, unique=True, index=True, nullable=False) # Important for routing queries
+    iata_code = Column(String, unique=True, index=True, nullable=False)
