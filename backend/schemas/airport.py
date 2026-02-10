@@ -14,6 +14,7 @@ class Airport(BaseModel):
     iso_country: str
     municipality: Optional[str] = None
     iata_code: str
+    source: str
     
     @field_validator('latitude')
     @classmethod

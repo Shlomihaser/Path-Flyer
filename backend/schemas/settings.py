@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     DB_NAME: str
     DATABASE_URL: str
     AIRPORTS_CSV_URL: str
+    OPENFLIGHTS_CSV_URL: str
+    OPENFLIGHTS_AIRLINES_URL: str
     
     model_config = SettingsConfigDict(
         env_file=('.env', '../.env'),

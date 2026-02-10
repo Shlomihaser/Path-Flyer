@@ -10,7 +10,7 @@ db-down:
 	cd .. && docker-compose down
 
 db-reset:
-	cd .. && docker-compose down -v && docker-compose up -d
+	cd .. && docker-compose down  && docker-compose up -d
 
 install:
 	pip install -r requirements.txt

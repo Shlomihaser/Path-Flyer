@@ -28,6 +28,7 @@ class OurAirportsSource(DataSource):
         })
         
         df = df[df['iata_code'].notna()]
+        df['source'] = self.name
         
         return df
     
